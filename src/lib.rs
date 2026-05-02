@@ -87,8 +87,11 @@
 //! assert_eq!(value, 42);
 //! ```
 
-use std::array;
-use std::iter;
+#![allow(clippy::test_attr_in_doctest)]
+#![no_std]
+
+use core::array;
+use core::iter;
 
 use proc_macro::Spacing;
 use proc_macro::{Delimiter, Group, Ident, Punct, TokenStream, TokenTree};
