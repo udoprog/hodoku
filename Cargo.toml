@@ -7,7 +7,6 @@ rust-version = "1.56"
 description = "A simple collection of macros to aid diagnostics during testing."
 documentation = "https://docs.rs/hodoku"
 readme = "README.md"
-homepage = "https://github.com/udoprog/hodoku"
 repository = "https://github.com/udoprog/hodoku"
 license = "MIT OR Apache-2.0"
 keywords = ["no_std", "testing"]
